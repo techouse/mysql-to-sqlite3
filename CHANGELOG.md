@@ -1,3 +1,9 @@
+# 2.6.2
+
+* [FEAT] add Python 3.15 and 3.15t support and update the Docker base image to `python:3.15-alpine` (#139)
+* [CI] run Python 3.9 test jobs on `ubuntu-24.04` (#141)
+* [TEST] add MariaDB 12.3 test coverage (#138)
+
 # 2.6.1
 
 * [FEAT] add MySQL 9.7.0 support
